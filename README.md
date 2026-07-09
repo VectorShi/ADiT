@@ -41,8 +41,10 @@ adit_L.ckpt  adit_M.ckpt  adit_S.ckpt  esm2_t33_650M_UR50D.pt
 ```
 
 ## Datasets
-The datasets used in this work are available at: `https://huggingface.co/datasets/VectorShi/ADiT_dataset`. 
-Steps: 1. Download the datasets. 2. Unzip them. 3. Place all files into the `./dataset` directory.
+The pretraining dataset `adit_pretrain_data` is available at: `https://modelscope.cn/datasets/SmartVector/ADiT_pretrain_data`.
+Other datasets used in this work are available at: `https://huggingface.co/datasets/VectorShi/ADiT_dataset`.
+
+Steps: 1. Download the datasets from the corresponding sources above. 2. Unzip them. 3. Place all files into the `./dataset` directory.
 
 ```bash
 ./dataset$ ls
